@@ -1,0 +1,62 @@
+@use "../abstracts" as *;
+
+.steps {
+  display: flex;
+  margin-top: 85px;
+  margin-left: 380px;
+  border-right: 1px solid $color-pink;
+
+  @include respond($bp-tablet) {
+    margin-left: 120px;
+  }
+
+  @include respond($bp-mobile) {
+    flex-direction: column;
+    margin-left: 0;
+    border-right: none;
+  }
+
+  &__left,
+  &__right {
+    max-width: 285px;
+
+    @include respond($bp-mobile) {
+      max-width: none;
+    }
+  }
+
+  &__right {
+    margin-left: 115px;
+
+    @include respond($bp-mobile) {
+      margin-left: 0;
+    }
+  }
+
+  &__number {
+    margin-bottom: 12px;
+    color: $color-pink;
+    text-transform: uppercase;
+    @include text(30px, 44px, 0.04em, 700);
+
+    &--first {
+      position: relative;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: -50px;
+        width: 65px;
+        height: 10px;
+        background-color: $color-pink;
+      }
+    }
+  }
+
+  &__text {
+    margin-bottom: 40px;
+    color: $color-white;
+    text-transform: uppercase;
+    @include text(14px, 21px);
+  }
+}

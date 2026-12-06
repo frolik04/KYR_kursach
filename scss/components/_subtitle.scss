@@ -1,0 +1,19 @@
+@use "../abstracts" as *;
+
+.subtitle {
+  position: relative;
+  z-index: $z-content;
+  margin-top: 70px;
+  text-align: center;
+  color: $color-white;
+  @include text(20px, 30px, 0.02em);
+
+  @include respond($bp-mobile) {
+    margin-top: 300px;
+  }
+
+  &--popular {
+    margin-top: 38px;
+    margin-bottom: 86px;
+  }
+}

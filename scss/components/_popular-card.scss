@@ -1,0 +1,75 @@
+@use "../abstracts" as *;
+
+.popular-card {
+  position: relative;
+  width: calc((100% - 60px) / 3);
+
+  &:not(:last-child) {
+    margin-right: 30px;
+  }
+
+  @include respond($bp-mobile) {
+    width: 100%;
+
+    &:not(:last-child) {
+      margin-right: 0;
+      margin-bottom: 40px;
+    }
+  }
+
+  &__image {
+    width: 100%;
+  }
+
+  &__name {
+    margin: 10px 0;
+    color: $color-white;
+    text-transform: uppercase;
+    @include text(20px, 30px);
+  }
+
+  &__price {
+    margin-bottom: 36px;
+    color: $color-white;
+    text-transform: uppercase;
+    @include text(14px, 21px, 0.04em, 700);
+  }
+
+  &__btn {
+    display: block;
+    padding: 16px 76px;
+    border: 0.5px solid $color-white;
+    color: $color-white;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    @include text(12px, 18px, 0.1em, 700);
+
+    @include respond($bp-mobile) {
+      padding: 16px 0;
+    }
+  }
+
+  &__badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+  }
+
+  &__arrow {
+    position: absolute;
+    top: 270px;
+
+    &--left {
+      left: -100px;
+    }
+
+    &--right {
+      right: -100px;
+    }
+
+    @include respond($bp-desktop) {
+      display: none;
+    }
+  }
+}

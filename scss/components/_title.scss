@@ -1,0 +1,39 @@
+@use "../abstracts" as *;
+
+.title {
+  max-width: $container-width;
+  margin: 0 auto;
+  font-family: $font-display;
+  text-transform: uppercase;
+  @include text(100px, 102px, 0.02em);
+
+  &__accent {
+    margin-left: 380px;
+
+    &--reason {
+      position: relative;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 57px;
+        left: -280px;
+        width: 255px;
+        height: 1px;
+        background-color: $color-pink;
+      }
+    }
+
+    &--questions {
+      margin-left: 95px;
+    }
+  }
+
+  @include respond($bp-mobile) {
+    font-size: 40px;
+
+    &__accent {
+      margin-left: 0;
+    }
+  }
+}

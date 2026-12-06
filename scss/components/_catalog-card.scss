@@ -1,0 +1,70 @@
+@use "../abstracts" as *;
+
+.catalog-card {
+  width: 540px;
+  max-width: 100%;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  background: $color-panel;
+  backdrop-filter: blur(5px);
+  border-radius: 20px;
+
+  &--first {
+    width: 445px;
+    max-width: 100%;
+    margin-top: 30px;
+    margin-left: 30px;
+
+    @include respond($bp-tablet) {
+      margin-left: 0;
+    }
+  }
+
+  &--left {
+    margin-right: 30px;
+    transform: translateY(-90px);
+
+    @include respond($bp-tablet) {
+      margin-right: 0;
+      transform: none;
+    }
+  }
+
+  &__info {
+    margin-left: 50px;
+  }
+
+  &__title {
+    max-width: 271px;
+    margin-top: 30px;
+    color: $color-accent;
+    text-transform: uppercase;
+    @include text(30px, 44px, 0.04em, 700);
+  }
+
+  &__item {
+    color: $color-white;
+    text-transform: uppercase;
+    @include text(18px, 27px);
+  }
+
+  &__link {
+    float: right;
+    color: $color-pink;
+    text-decoration: underline;
+    text-transform: uppercase;
+    @include text(12px, 18px, 0.1em, 700);
+  }
+
+  @include respond($bp-tablet) {
+    margin: 0 auto;
+  }
+
+  @include respond($bp-mobile) {
+    padding-right: 20px;
+
+    &__info {
+      margin-left: 20px;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+@use "../abstracts" as *;
+
+.container {
+  position: relative;
+  max-width: $container-width;
+  margin: 0 auto;
+
+  @include respond($bp-tablet) {
+    padding: 0 40px;
+  }
+
+  @include respond($bp-mobile) {
+    padding: 0 20px;
+  }
+}
