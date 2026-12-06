@@ -1,0 +1,5 @@
+// Точка входа. Компиляция: sass scss/main.scss dist/main.css
+@use "base";
+@use "components";
+@use "layout";
+@use "sections";
