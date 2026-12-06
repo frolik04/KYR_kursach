@@ -1,0 +1,26 @@
+@use "variables" as *;
+
+@mixin respond($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+// Типографика: размер / межстрочный / трекинг / насыщенность
+@mixin text($size, $line, $spacing: 0.04em, $weight: 400) {
+  font-size: $size;
+  line-height: $line;
+  letter-spacing: $spacing;
+  font-weight: $weight;
+}
+
+@mixin caps($size, $line, $spacing: 0.04em, $weight: 400) {
+  @include text($size, $line, $spacing, $weight);
+  text-transform: uppercase;
+}
+
+@mixin cover-bg($url) {
+  background-image: url($url);
+  background-size: cover;
+  background-repeat: no-repeat;
+}

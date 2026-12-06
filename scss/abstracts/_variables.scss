@@ -1,0 +1,27 @@
+// Цвета
+$color-bg: #040a0a;
+$color-black: #000;
+$color-white: #fff;
+$color-accent: #43ffd2;
+$color-pink: #d978ac;
+$color-input-text: #395959;
+$color-panel: rgba(0, 0, 0, 0.2);
+
+// Шрифты
+$font-base: "Oswald", sans-serif;
+$font-display: "Cormorant", serif;
+
+// Сетка
+$container-width: 1110px;
+$page-width: 1440px;
+
+// Брейкпоинты (max-width)
+$bp-mobile: 768px;
+$bp-tablet: 1130px;
+$bp-laptop: 1366px;
+$bp-desktop: 1400px;
+
+// Слои
+$z-content: 3;
+$z-flower: 1;
+$z-accent: 2;
