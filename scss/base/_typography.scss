@@ -1,0 +1,7 @@
+@use "../abstracts" as *;
+
+body {
+  font-family: $font-base;
+  background-color: $color-bg;
+  color: $color-white;
+}
