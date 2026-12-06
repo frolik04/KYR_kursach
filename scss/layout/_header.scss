@@ -1,0 +1,178 @@
+@use "../abstracts" as *;
+
+// Шапка на главной (поверх hero) и сплошная шапка внутренних страниц
+.header {
+  position: relative;
+  z-index: $z-content;
+  height: 62px;
+
+  &__container {
+    display: flex;
+    align-items: center;
+  }
+
+  &__logo {
+    flex: none;
+    width: 103px;
+  }
+
+  &__nav {
+    flex: none;
+  }
+
+  @include respond($bp-tablet) {
+    .menu__item:not(:last-child) {
+      margin-right: 24px;
+    }
+
+    .menu__link {
+      font-size: 12px;
+    }
+
+    .header__phone {
+      margin-right: 20px;
+      font-size: 12px;
+    }
+  }
+
+  @include respond($bp-mobile) {
+    display: none;
+  }
+
+  // Внутренние страницы: чёрная полоса 80px, телефон и корзина справа
+  &--solid {
+    height: 80px;
+    background-color: $color-black;
+
+    .header__container {
+      height: 100%;
+    }
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+  }
+
+  &__phone {
+    display: flex;
+    align-items: center;
+    margin-right: 41px;
+    color: $color-accent;
+    text-decoration: none;
+    @include text(14px, 21px, 0.1em);
+  }
+
+  &__phone-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+  }
+
+  &__cart {
+    position: relative;
+    display: block;
+    width: 25px;
+    top: -1px;
+    height: 23px;
+    margin-right: 18px;
+  }
+
+  &__cart-icon {
+    display: block;
+  }
+
+  &__cart-count {
+    position: absolute;
+    top: -6px;
+    left: 18px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: $color-accent;
+    color: $color-black;
+    text-align: center;
+    @include text(11px, 16px, 0, 400);
+  }
+}
+
+.menu {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item:not(:last-child) {
+    margin-right: 50px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    color: $color-white;
+    text-decoration: none;
+    text-transform: uppercase;
+    @include text(14px, 21px, normal);
+  }
+
+  &__search-icon {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 12px;
+    background: url("../img/search.svg") center / cover no-repeat;
+    cursor: pointer;
+  }
+}
+
+.address {
+  position: absolute;
+  top: 20px;
+  right: 0;
+  z-index: $z-content;
+  text-align: right;
+  text-transform: uppercase;
+
+  &__item--first {
+    margin-bottom: 26px;
+  }
+
+  &__title {
+    color: $color-accent;
+    @include text(14px, 21px, normal);
+  }
+
+  &__text {
+    @include text(10px, 15px, normal, 300);
+  }
+
+  @include respond($bp-mobile) {
+    display: none;
+  }
+}
+
+.social {
+  position: absolute;
+  top: 201px;
+  right: 0;
+  z-index: $z-content;
+  display: flex;
+  flex-direction: column;
+  padding: 17px 20px;
+  border-radius: 10px;
+  background-color: $color-panel;
+
+  &__link:not(:last-child) {
+    margin-bottom: 20px;
+  }
+
+  &__icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  @include respond($bp-mobile) {
+    display: none;
+  }
+}
