@@ -1,0 +1,44 @@
+@use "../abstracts/variables" as *;
+
+/* --- Бургер --- */
+.burger {
+  position: relative;
+  z-index: 31;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+}
+
+@media (min-width: 1024px) {
+  .burger {
+    display: none;
+  }
+}
+
+.burger__line {
+  display: block;
+  width: 20px;
+  height: 1px;
+  background: $color-white;
+  transform-origin: center;
+  transition:
+    transform $duration $ease,
+    opacity $duration $ease;
+}
+
+.burger.is-open .burger__line:nth-child(1) {
+  transform: translateY(5px) rotate(45deg);
+}
+
+.burger.is-open .burger__line:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.is-open .burger__line:nth-child(3) {
+  transform: translateY(-5px) rotate(-45deg);
+}

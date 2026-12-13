@@ -1,0 +1,86 @@
+@use "../abstracts/variables" as *;
+
+/* --- Поиск --- */
+.search {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: $z-modal;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 120px 20px 40px;
+  background: $color-overlay;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity $duration $ease, visibility $duration $ease;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  &__dialog {
+    width: 100%;
+    max-width: 640px;
+  }
+
+  &__form {
+    display: flex;
+    gap: 12px;
+  }
+
+  &__input {
+    flex: 1;
+    height: 56px;
+    padding: 0 20px;
+    border: 1px solid $color-accent;
+    background: transparent;
+    color: $color-white;
+    text-transform: uppercase;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.04em;
+    font-weight: 400;
+
+    &::placeholder {
+      color: $color-input-text;
+    }
+  }
+
+  &__submit {
+    min-width: 56px;
+    min-height: 56px;
+    background: $color-accent;
+    color: $color-black;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+  }
+
+  &__close {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    font-size: 28px;
+    line-height: 1;
+    color: $color-white;
+  }
+
+  &__hint {
+    margin-top: 16px;
+    color: $color-muted;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.04em;
+    font-weight: 400;
+  }
+}

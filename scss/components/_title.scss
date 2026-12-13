@@ -1,0 +1,138 @@
+@use "../abstracts/variables" as *;
+
+/* --- Заголовки --- */
+.title {
+  max-width: $container-width;
+  margin: 0 auto;
+  font-family: $font-display;
+  text-transform: uppercase;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 64px;
+    line-height: 70px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 80px;
+    line-height: 86px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .title {
+    font-size: 100px;
+    line-height: 102px;
+  }
+}
+
+.title__accent {
+  display: inline-block;
+}
+
+@media (min-width: 1024px) {
+  .title__accent {
+    margin-left: 180px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .title__accent {
+    margin-left: 380px;
+  }
+}
+
+.title__accent--reason {
+  position: relative;
+  margin-left: 0;
+}
+
+.title__accent--reason::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -120px;
+  width: 100px;
+  height: 1px;
+  background-color: $color-pink;
+}
+
+@media (min-width: 1024px) {
+  .title__accent--reason {
+    display: table;
+    margin-left: 180px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .title__accent--reason {
+    margin-left: 380px;
+  }
+
+  .title__accent--reason::before {
+    left: -285px;
+    width: 255px;
+  }
+}
+
+.title__accent--questions {
+  margin-left: 0;
+}
+
+@media (min-width: 768px) {
+  .title__accent--questions {
+    margin-left: 40px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .title__accent--questions {
+    margin-left: 95px;
+  }
+}
+
+.title__accent--offer {
+  margin-left: 0;
+}
+
+@media (min-width: 1024px) {
+  .title__accent--offer {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .catalog .title,
+  .popular__container > .title {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .title__accent--popular {
+    margin-left: 51px;
+  }
+
+  .offer__title {
+    padding-left: 23px;
+  }
+
+  .title__accent--offer {
+    margin-left: 79px;
+  }
+
+  .title__accent--reason {
+    margin-left: 106px;
+  }
+
+  .title__accent--reason::before {
+    left: -106px;
+    width: 96px;
+  }
+}

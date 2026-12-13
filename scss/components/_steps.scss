@@ -1,0 +1,161 @@
+@use "../abstracts/variables" as *;
+
+/* --- Шаги заказа --- */
+.steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+  .steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 56px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .steps {
+    display: flex;
+    gap: 0;
+    margin-top: 74px;
+    margin-left: 380px;
+    border-right: 1px solid $color-pink;
+  }
+
+  .steps__left {
+    flex: none;
+    width: 285px;
+  }
+
+  .steps__right {
+    width: 285px;
+    margin-left: 95px;
+  }
+}
+
+.steps__number {
+  margin-bottom: 12px;
+  color: $color-pink;
+  text-transform: uppercase;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+}
+
+@media (min-width: 1280px) {
+  .steps__number {
+    font-size: 30px;
+    line-height: 44px;
+  }
+}
+
+.steps__number--first {
+  position: relative;
+}
+
+.steps__number--first::before {
+  content: "";
+  position: absolute;
+  top: -28px;
+  width: 65px;
+  height: 10px;
+  background-color: $color-pink;
+}
+
+@media (min-width: 1280px) {
+  .steps__number--first::before {
+    top: -50px;
+  }
+}
+
+.steps__text {
+  margin-bottom: 24px;
+  color: $color-white;
+  text-transform: uppercase;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+@media (min-width: 1280px) {
+  .steps__text {
+    margin-bottom: 40px;
+  }
+
+  .steps__left > :last-child,
+  .steps__right > :last-child {
+    margin-bottom: 0;
+  }
+
+  .steps__left > :nth-child(2) {
+    max-width: 247px;
+  }
+
+  .steps__left > :nth-child(4) {
+    max-width: 265px;
+  }
+
+  .steps__left > :nth-child(6) {
+    max-width: 285px;
+  }
+
+  .steps__right > :nth-child(2) {
+    max-width: 242px;
+  }
+
+  .steps__right > :nth-child(4) {
+    max-width: 212px;
+  }
+}
+
+@media (max-width: 767px) {
+  .steps {
+    display: block;
+    margin-top: 50px;
+  }
+
+  .steps__number {
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.04em;
+  }
+
+  .steps__text {
+    margin-bottom: 20px;
+    text-transform: none;
+    line-height: 17px;
+  }
+
+  .steps__number--first::before {
+    top: -30px;
+    width: 45px;
+  }
+
+  .steps__left > :nth-child(1),
+  .steps__left > :nth-child(2) {
+    width: 147px;
+    margin-left: 153px;
+  }
+
+  .steps__left > :nth-child(3),
+  .steps__left > :nth-child(4) {
+    width: 204px;
+    margin-left: 102px;
+  }
+
+  .steps__left > :nth-child(5),
+  .steps__left > :nth-child(6) {
+    width: 210px;
+    margin-left: 51px;
+  }
+
+  .steps__right > * {
+    width: 100%;
+  }
+}

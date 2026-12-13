@@ -1,0 +1,187 @@
+@use "../abstracts/variables" as *;
+
+/* --- Форма --- */
+.form {
+  max-width: 445px;
+  margin: 32px auto 0;
+}
+
+@media (min-width: 1024px) {
+  .form {
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: -40px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .form {
+    margin-top: -100px;
+  }
+}
+
+.form__text {
+  position: relative;
+  max-width: 255px;
+  margin: 0 0 30px auto;
+  color: $color-white;
+  text-transform: uppercase;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+.form__text::before {
+  content: "";
+  position: absolute;
+  top: -24px;
+  width: 255px;
+  height: 1px;
+  background-color: $color-accent;
+}
+
+@media (min-width: 1280px) {
+  .form__text {
+    margin-right: 2px;
+  }
+
+  .form__text::before {
+    top: -53px;
+  }
+}
+
+.form__fields {
+  display: flex;
+  flex-direction: column;
+}
+
+.form__input,
+.form__textarea {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 10px;
+  padding: 0 20px;
+  border: 1px solid $color-accent;
+  background-color: transparent;
+  color: $color-white;
+  text-transform: uppercase;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+  transition:
+    border-color $duration $ease,
+    box-shadow $duration $ease;
+}
+
+.form__input::placeholder,
+.form__textarea::placeholder {
+  color: $color-input-text;
+}
+
+.form__input:hover,
+.form__textarea:hover {
+  border-color: #7affe0;
+}
+
+.form__input:focus,
+.form__textarea:focus {
+  outline: none;
+  border-color: $color-accent;
+  box-shadow: 0 0 0 3px rgba(67, 255, 210, 0.2);
+}
+
+.form__input.is-invalid,
+.form__textarea.is-invalid {
+  border-color: $color-pink;
+}
+
+.form__textarea {
+  height: 120px;
+  margin-bottom: 20px;
+  padding-top: 19px;
+  resize: vertical;
+}
+
+.form__error {
+  display: none;
+  margin: -4px 0 10px;
+  color: $color-pink;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+.form__input.is-invalid + .form__error,
+.form__textarea.is-invalid + .form__error {
+  display: block;
+}
+
+.form__btn {
+  width: 100%;
+  max-width: 255px;
+  margin: 0 0 10px;
+  border: none;
+}
+
+.form__status {
+  margin-bottom: 8px;
+  color: $color-accent;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+.form__status:empty {
+  display: none;
+}
+
+.form__description {
+  max-width: 320px;
+  color: $color-white;
+  font-size: 10px;
+  line-height: 12px;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+
+@media (min-width: 1280px) {
+  .form__description {
+    max-width: 342px;
+  }
+}
+
+.form__link {
+  color: $color-pink;
+  text-decoration: underline;
+  transition: color $duration $ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .form__link:hover {
+    color: $color-accent;
+  }
+}
+
+@media (max-width: 767px) {
+  .form {
+    max-width: none;
+    margin-top: 135px;
+  }
+
+  .form__text {
+    margin-left: 0;
+  }
+
+  .form__text::before {
+    top: -20px;
+    width: 96px;
+  }
+
+  .form__description {
+    max-width: 248px;
+  }
+}

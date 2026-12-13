@@ -1,0 +1,64 @@
+@use "../abstracts/variables" as *;
+
+/* --- Кнопки --- */
+.btn {
+  position: relative;
+  z-index: $z-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  min-height: 50px;
+  margin: 47px auto 0;
+  padding: 16px 12px;
+  overflow: hidden;
+  border: none;
+  background-color: $color-accent;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: $color-black;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  transition:
+    transform $duration $ease,
+    box-shadow $duration $ease,
+    background-color $duration $ease,
+    filter $duration $ease;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.45) 0%, transparent 70%);
+  opacity: 0;
+  transform: scale(0.4);
+  transition:
+    opacity 0.4s $ease,
+    transform 0.4s $ease;
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(67, 255, 210, 0.28);
+    filter: brightness(1.05);
+  }
+
+  .btn:hover::after {
+    opacity: 1;
+    transform: scale(1.4);
+  }
+}
+
+.btn:active {
+  transform: translateY(0);
+}
