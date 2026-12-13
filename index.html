@@ -2,400 +2,742 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lover Flower</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400&family=Oswald:wght@200;300;400;700&display=swap"
+    <meta
+      name="description"
+      content="Lover Flower — свежие цветы и букеты в Минске. Доставка 24/7, индивидуальные композиции и готовые букеты."
     />
-    <link rel="stylesheet" href="/dist/main.css" />
+    <meta name="theme-color" content="#040a0a" />
+    <title>Lover Flower</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="dist/main.css" />
   </head>
-
   <body>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container">
-        <!-- Header -->
-        <header class="header">
-          <div class="header__container">
-            <a href="index.html" class="header__logo">
-              <img class="header__logo-img" src="img/logo.svg" alt="logo" />
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <!-- ===== ШАПКА САЙТА ===== -->
+    <header class="header header--overlay" data-header>
+      <div class="container header__container">
+        <button
+          class="burger"
+          type="button"
+          data-burger
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+        <a href="index.html" class="header__logo">
+          <img
+            class="header__logo-img"
+            src="img/logo.svg"
+            alt="Lover Flower"
+            width="103"
+            height="56"
+          />
+        </a>
+        <nav
+          class="header__nav"
+          id="site-nav"
+          aria-label="Основное меню"
+          data-nav
+        >
+          <ul class="menu">
+            <li class="menu__item">
+              <a href="#catalog" class="menu__link">Каталог</a>
+            </li>
+            <li class="menu__item">
+              <a href="#offer" class="menu__link">Доставка и оплата</a>
+            </li>
+            <li class="menu__item">
+              <a href="#reason" class="menu__link">О нас</a>
+            </li>
+            <li class="menu__item">
+              <a href="#contacts" class="menu__link">Контакты</a>
+            </li>
+            <li class="menu__item">
+              <a href="#questions" class="menu__link">FAQ</a>
+            </li>
+            <li class="menu__item">
+              <a href="#search" class="menu__link" data-search-open>
+                <span class="menu__search-icon" aria-hidden="true"></span>
+                поиск
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <a href="tel:+375291136969" class="header__phone header__phone--mobile">
+          <img
+            src="img/call.svg"
+            alt=""
+            class="header__phone-icon"
+            width="16"
+            height="16"
+          />
+          +375 (29) 113-69-69
+        </a>
+        <div class="header__contacts">
+          <a
+            href="#popular"
+            class="header__cart"
+            aria-label="Корзина, 5 товаров"
+          >
+            <img
+              src="img/cart.svg"
+              alt=""
+              class="header__cart-icon"
+              width="25"
+              height="23"
+            />
+            <span class="header__cart-count">5</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== ОСНОВНАЯ ЧАСТЬ ===== -->
+    <main id="main">
+      <!-- ===== ГЛАВНЫЙ БЛОК ===== -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="address">
+            <div class="address__item address__item--first">
+              <a class="address__title" href="mailto:zakaz@loverflower.by"
+                >zakaz@loverflower.by</a
+              >
+              <div class="address__text">
+                Доставка 24/7 по договоренности с оператором
+              </div>
+            </div>
+            <div class="address__item">
+              <div class="address__title">ул. Тимирязева 67</div>
+              <div class="address__text">10:00 до 21:00<br />без выходных</div>
+            </div>
+          </div>
+
+          <div class="social">
+            <a
+              href="https://instagram.com"
+              class="social__link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <img
+                src="img/inst.svg"
+                alt=""
+                class="social__icon"
+                width="24"
+                height="24"
+              />
             </a>
-            <nav class="header__nav">
-              <ul class="menu">
-                <li class="menu__item">
-                  <a href="" class="menu__link">Каталог</a>
+            <a
+              href="https://wa.me/375291136969"
+              class="social__link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+            >
+              <img
+                src="img/whatsupp.svg"
+                alt=""
+                class="social__icon"
+                width="24"
+                height="24"
+              />
+            </a>
+            <a
+              href="tel:+375291136969"
+              class="social__link"
+              aria-label="Позвонить"
+            >
+              <img
+                src="img/phone.svg"
+                alt=""
+                class="social__icon"
+                width="24"
+                height="24"
+              />
+            </a>
+          </div>
+
+          <div class="hero-aside">
+            <a class="header__phone" href="tel:+375291136969"
+              >+375 (29) 113-69-69</a
+            >
+            <a class="header__phone hero-aside__call" href="#questions"
+              ><img
+                src="img/call.svg"
+                alt=""
+                class="header__phone-icon"
+                width="16"
+                height="16"
+              />заказать звонок</a
+            >
+            <a
+              href="#popular"
+              class="header__cart"
+              aria-label="Корзина, 5 товаров"
+            >
+              <img
+                src="img/cart.svg"
+                alt=""
+                class="header__cart-icon"
+                width="25"
+                height="23"
+              />
+              <span class="header__cart-count">5</span>
+            </a>
+          </div>
+
+          <h1 class="hero__title" id="hero-title">
+            Lover <span class="hero__title-accent">Flower</span>
+          </h1>
+          <p class="subtitle">
+            Создаём для тех, кто ценит свежесть и изящество цветка
+          </p>
+          <a href="#catalog" class="btn">смотреть каталог</a>
+        </div>
+        <img
+          src="img/bg-top.webp"
+          alt="Букет в руках"
+          class="hero__flower"
+          fetchpriority="high"
+          width="900"
+          height="1100"
+        />
+      </section>
+
+      <!-- ===== КАТАЛОГ ===== -->
+      <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+        <h2 class="title" id="catalog-title">Каталог</h2>
+        <div class="catalog__container">
+          <div class="container">
+            <div class="catalog__top">
+              <div class="catalog__info reveal">
+                <p class="catalog__info-text">
+                  У нас самый большой выбор цветов, букетов, открыток и
+                  подарков. Мы всегда поможем вам подобрать букет для вашего
+                  события, наш менеджер вас проконсультирует и поможет
+                  определиться с выбором
+                </p>
+                <p class="catalog__info-text catalog__info-text--sub">
+                  Ознакомьтесь с нашими разделами каталога
+                </p>
+              </div>
+              <article
+                class="catalog-card catalog-card--first reveal reveal--delay-1"
+              >
+                <div class="catalog-card__info">
+                  <h3 class="catalog-card__title">
+                    готовые букеты из сухоцветов
+                  </h3>
+                  <ul class="catalog-card__list">
+                    <li class="catalog-card__item">букеты</li>
+                    <li class="catalog-card__item">для интерьера</li>
+                    <li class="catalog-card__item">Композиции</li>
+                  </ul>
+                  <a href="#popular" class="catalog-card__link"
+                    >смотреть каталог</a
+                  >
+                </div>
+              </article>
+            </div>
+
+            <div class="catalog__bottom">
+              <article class="catalog-card catalog-card--left reveal">
+                <div class="catalog-card__info">
+                  <h3 class="catalog-card__title">Цветы</h3>
+                  <ul class="catalog-card__list">
+                    <li class="catalog-card__item">Сборные букеты</li>
+                    <li class="catalog-card__item">Монобукеты</li>
+                    <li class="catalog-card__item">Композиции из цветов</li>
+                    <li class="catalog-card__item">розы</li>
+                    <li class="catalog-card__item">свадебные</li>
+                  </ul>
+                  <a href="#popular" class="catalog-card__link"
+                    >смотреть каталог</a
+                  >
+                </div>
+              </article>
+              <article class="catalog-card reveal reveal--delay-1">
+                <div class="catalog-card__info">
+                  <h3 class="catalog-card__title">дополнительно</h3>
+                  <ul class="catalog-card__list">
+                    <li class="catalog-card__item">шары</li>
+                    <li class="catalog-card__item">игрушки</li>
+                    <li class="catalog-card__item">открытки</li>
+                    <li class="catalog-card__item">упаковка</li>
+                  </ul>
+                  <a href="#popular" class="catalog-card__link"
+                    >смотреть каталог</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ПОПУЛЯРНОЕ И ЗАКАЗ ===== -->
+      <div class="content-bg">
+        <!-- ===== ПОПУЛЯРНЫЕ БУКЕТЫ ===== -->
+        <section class="popular" id="popular" aria-labelledby="popular-title">
+          <div class="popular__container">
+            <h2 class="title" id="popular-title">
+              Популярные
+              <span class="title__accent title__accent--popular">букеты</span>
+            </h2>
+            <div class="container">
+              <p class="subtitle subtitle--popular">
+                Самые любимые композиции наших клиентов
+              </p>
+              <div class="popular__viewport">
+                <div class="popular__cards" data-carousel>
+                  <article class="popular-card reveal">
+                    <div class="popular-card__media">
+                      <img
+                        src="img/icon-new.svg"
+                        alt="Новинка"
+                        class="popular-card__badge"
+                        width="48"
+                        height="48"
+                      />
+                      <picture
+                        ><source
+                          media="(max-width: 767px)"
+                          srcset="img/popular-m1.webp" />
+                        <img
+                          src="img/popular1.webp"
+                          alt="Букет Лучший день"
+                          class="popular-card__image"
+                          width="350"
+                          height="450"
+                          loading="lazy"
+                      /></picture>
+                    </div>
+                    <h3 class="popular-card__name">лучший день</h3>
+                    <p class="popular-card__price">167 BYN</p>
+                    <a href="#questions" class="popular-card__btn">В корзину</a>
+                  </article>
+                  <article class="popular-card reveal reveal--delay-1">
+                    <div class="popular-card__media">
+                      <picture
+                        ><source
+                          media="(max-width: 767px)"
+                          srcset="img/popular-m2.webp" />
+                        <img
+                          src="img/popular2.webp"
+                          alt="Букет Нежность"
+                          class="popular-card__image"
+                          width="350"
+                          height="450"
+                          loading="lazy"
+                      /></picture>
+                    </div>
+                    <h3 class="popular-card__name">лучший день</h3>
+                    <p class="popular-card__price">150 BYN</p>
+                    <a href="#questions" class="popular-card__btn">В корзину</a>
+                  </article>
+                  <article class="popular-card reveal reveal--delay-2">
+                    <div class="popular-card__media">
+                      <img
+                        src="img/icon-sale.svg"
+                        alt="Скидка"
+                        class="popular-card__badge"
+                        width="48"
+                        height="48"
+                      />
+                      <picture
+                        ><source
+                          media="(max-width: 767px)"
+                          srcset="img/popular-m3.webp" />
+                        <img
+                          src="img/popular3.webp"
+                          alt="Букет Для неё"
+                          class="popular-card__image"
+                          width="350"
+                          height="450"
+                          loading="lazy"
+                      /></picture>
+                    </div>
+                    <h3 class="popular-card__name">лучший день</h3>
+                    <p class="popular-card__price">
+                      180 BYN <del class="popular-card__old">200 BYN</del>
+                    </p>
+                    <a href="#questions" class="popular-card__btn">В корзину</a>
+                  </article>
+                  <article class="popular-card">
+                    <div class="popular-card__media">
+                      <img
+                        src="img/popular2.webp"
+                        alt="Букет Вечер"
+                        class="popular-card__image"
+                        width="350"
+                        height="450"
+                        loading="lazy"
+                      />
+                    </div>
+                    <h3 class="popular-card__name">для неё</h3>
+                    <p class="popular-card__price">165 BYN</p>
+                    <a href="#questions" class="popular-card__btn">В корзину</a>
+                  </article>
+                </div>
+              </div>
+              <div class="popular__controls">
+                <button
+                  class="popular__arrow"
+                  type="button"
+                  data-carousel-prev
+                  aria-label="Предыдущий букет"
+                >
+                  <img src="img/arrow-left.svg" alt="" width="18" height="18" />
+                </button>
+                <button
+                  class="popular__arrow"
+                  type="button"
+                  data-carousel-next
+                  aria-label="Следующий букет"
+                >
+                  <img
+                    src="img/arrow-right.svg"
+                    alt=""
+                    width="18"
+                    height="18"
+                  />
+                </button>
+              </div>
+              <div class="popular__footer">
+                <a href="#catalog" class="popular__all"
+                  >смотреть весь каталог</a
+                >
+                <img
+                  src="img/pink-arrow.svg"
+                  alt=""
+                  class="popular__hint-arrow"
+                  width="40"
+                  height="12"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== КАК СДЕЛАТЬ ЗАКАЗ ===== -->
+        <section class="offer" id="offer" aria-labelledby="offer-title">
+          <img
+            src="img/offer-flower.webp"
+            alt=""
+            class="offer__flower"
+            width="320"
+            height="480"
+            loading="lazy"
+          />
+          <div class="container">
+            <h2 class="title offer__title" id="offer-title">
+              Как сделать
+              <span class="title__accent title__accent--offer">заказ</span>
+            </h2>
+            <div class="steps reveal">
+              <div class="steps__left">
+                <p class="steps__number steps__number--first">1 шаг</p>
+                <p class="steps__text">
+                  Выберите какие цветы или подарки вы хотите купить
+                </p>
+                <p class="steps__number">2 шаг</p>
+                <p class="steps__text">
+                  Оформите заказ, и мы отправим вам подтверждение на электронную
+                  почту, а так же менеджер свяжется с вами по телефону или в
+                  WhatsApp
+                </p>
+                <p class="steps__number">3 шаг</p>
+                <p class="steps__text">
+                  Наши флористы бережно подойдут к созданию букета цветов в
+                  самом начале дня или накануне
+                </p>
+              </div>
+              <div class="steps__right">
+                <p class="steps__number">4 шаг</p>
+                <p class="steps__text">
+                  Один из наших курьеров или партнёров доставит ваш заказ по
+                  указанному адресу. Мы отправим вам сообщение в Whats App как
+                  только заказ будет доставлен
+                </p>
+                <p class="steps__number">5 шаг</p>
+                <p class="steps__text">
+                  Наслаждайтесь цветами, если вы заказали их для дома или
+                  любовью, которой поделились, если вы заказали для друга
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== ОСОБЕННЫЙ ПОВОД ===== -->
+      <section class="reason" id="reason" aria-labelledby="reason-title">
+        <div class="container">
+          <div class="reason__top">
+            <h2 class="title" id="reason-title">
+              Особенный
+              <span class="title__accent title__accent--reason">повод?</span>
+            </h2>
+            <img
+              src="img/reason1.webp"
+              alt="Букет пионов"
+              class="reason__img reveal"
+              width="255"
+              height="255"
+              loading="lazy"
+            />
+          </div>
+          <div class="reason__info">
+            <div class="reason__text reveal">
+              <p class="reason__main-text">
+                Мы готовы прийти на помощь и собрать уникальный букет, на любой
+                вкус, бюджет и для любого события по вашему индивидуальному
+                заказу.
+              </p>
+              <ul class="reason__list">
+                <li class="reason__item">
+                  учтем даже самые изысканные пожелания;
                 </li>
-                <li class="menu__item">
-                  <a href="" class="menu__link">Доставка и оплата </a>
+                <li class="reason__item">
+                  подберем свежайшие цветы и сделаем уникальный букет или
+                  композицию;
                 </li>
-                <li class="menu__item">
-                  <a href="" class="menu__link">О нас</a>
-                </li>
-                <li class="menu__item">
-                  <a href="" class="menu__link">Контакты</a>
-                </li>
-                <li class="menu__item">
-                  <a href="" class="menu__link">FAQ</a>
-                </li>
-                <li class="menu__item">
-                  <a href="" class="menu__link menu__link--search">
-                    <span class="menu__search-icon"></span>
-                    поиск
-                  </a>
+                <li class="reason__item">
+                  оплатить можно при получении или онлайн на сайте
                 </li>
               </ul>
-            </nav>
-          </div>
-        </header>
-
-        <!-- Address -->
-        <div class="address">
-          <div class="address__item address__item--first">
-            <div class="address__title">zakaz@loverflower.by</div>
-            <div class="address__text">
-              Доставка 24/7 по договоренности с оператором
-            </div>
-          </div>
-          <div class="address__item">
-            <div class="address__title">ул. Тимирязева 67</div>
-            <div class="address__text">10:00 до 21:00 без выходных</div>
-          </div>
-        </div>
-
-        <!-- Social (side panel) -->
-        <div class="social">
-          <a href="" class="social__link"
-            ><img src="img/inst.svg" alt="" class="social__icon"
-          /></a>
-          <a href="" class="social__link"
-            ><img src="img/whatsupp.svg" alt="" class="social__icon"
-          /></a>
-          <a href="" class="social__link"
-            ><img src="img/phone.svg" alt="" class="social__icon"
-          /></a>
-        </div>
-
-        <!-- Hero content -->
-        <h1 class="hero__title">
-          Lover<span class="hero__title-accent">Flower</span>
-        </h1>
-
-        <p class="subtitle">
-          Создаём для тех, кто ценит свежесть и изящество цветка
-        </p>
-        <a href="" class="btn">смотреть каталог</a>
-      </div>
-      <img src="img/bg-top.png" alt="" class="hero__flower" />
-    </section>
-
-    <!-- CATALOG -->
-    <section class="catalog">
-      <h2 class="title">Каталог</h2>
-      <div class="catalog__container">
-        <div class="container">
-          <div class="catalog__top">
-            <div class="catalog__info">
-              <p class="catalog__info-text">
-                У нас самый большой выбор цветов, букетов, открыток и подарков.
-                Мы всегда поможем вам подобрать букет для вашего события, наш
-                менеджер вас проконсультирует и поможет определиться с выбором
-              </p>
-              <div class="catalog__info-text catalog__info-text--sub">
-                Ознакомьтесь с нашими разделами каталога
-              </div>
-            </div>
-            <div class="catalog-card catalog-card--first">
-              <div class="catalog-card__info">
-                <p class="catalog-card__title">готовые букеты из сухоцветов</p>
-                <ul class="catalog-card__list">
-                  <li class="catalog-card__item">букеты</li>
-                  <li class="catalog-card__item">для интерьера</li>
-                  <li class="catalog-card__item">Композиции</li>
-                </ul>
-                <a href="" class="catalog-card__link">смотреть каталог</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="catalog__bottom">
-            <div class="catalog-card catalog-card--left">
-              <div class="catalog-card__info">
-                <p class="catalog-card__title">Цветы</p>
-                <ul class="catalog-card__list">
-                  <li class="catalog-card__item">Сборные букеты</li>
-                  <li class="catalog-card__item">Монобукеты</li>
-                  <li class="catalog-card__item">Композиции из цветов</li>
-                  <li class="catalog-card__item">розы</li>
-                  <li class="catalog-card__item">свадебные</li>
-                </ul>
-                <a href="" class="catalog-card__link">смотреть каталог</a>
-              </div>
-            </div>
-            <div class="catalog-card">
-              <div class="catalog-card__info">
-                <p class="catalog-card__title">дополнительно</p>
-                <ul class="catalog-card__list">
-                  <li class="catalog-card__item">шары</li>
-                  <li class="catalog-card__item">игрушки</li>
-                  <li class="catalog-card__item">открытки</li>
-                  <li class="catalog-card__item">упаковка</li>
-                </ul>
-                <a href="" class="catalog-card__link">смотреть каталог</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="content-bg">
-      <!-- POPULAR -->
-      <section class="popular">
-        <div class="popular__container">
-          <h2 class="title">
-            Популярные <span class="title__accent">букеты</span>
-          </h2>
-          <div class="container">
-            <p class="subtitle subtitle--popular">
-              Самые любимые композиции наших клиентов
-            </p>
-            <div class="popular__cards">
-              <div class="popular-card">
+              <div class="reason__action">
                 <img
-                  src="img/arrow-left.svg"
+                  src="img/arrow-bottom.svg"
                   alt=""
-                  class="popular-card__arrow popular-card__arrow--left"
+                  class="reason__arrow"
+                  width="40"
+                  height="40"
                 />
-                <img
-                  src="img/icon-new.svg"
-                  alt="new"
-                  class="popular-card__badge"
-                />
-                <img
-                  src="img/popular1.png"
-                  alt="flowers"
-                  class="popular-card__image"
-                />
-                <p class="popular-card__name">лучший день</p>
-                <p class="popular-card__price">167 BYN</p>
-                <a href="" class="popular-card__btn">В корзину</a>
-              </div>
-              <div class="popular-card">
-                <img
-                  src="img/popular2.png"
-                  alt="flowers"
-                  class="popular-card__image"
-                />
-                <p class="popular-card__name">лучший день</p>
-                <p class="popular-card__price">150 BYN</p>
-                <a href="" class="popular-card__btn">В корзину</a>
-              </div>
-              <div class="popular-card">
-                <img
-                  src="img/arrow-right.svg"
-                  alt=""
-                  class="popular-card__arrow popular-card__arrow--right"
-                />
-                <img
-                  src="img/icon-sale.svg"
-                  alt="sale"
-                  class="popular-card__badge"
-                />
-                <img
-                  src="img/popular3.png"
-                  alt="flowers"
-                  class="popular-card__image"
-                />
-                <p class="popular-card__name">лучший день</p>
-                <p class="popular-card__price">180 BYN ₽</p>
-                <a href="" class="popular-card__btn">В корзину</a>
+                <a href="#questions" class="btn reason__btn"
+                  >собрать индивидуальный букет</a
+                >
               </div>
             </div>
-            <a href="" class="popular__all">смотреть весь каталог</a>
-            <img src="img/pink-arrow.svg" alt="arrow" class="popular__arrow" />
-          </div>
-        </div>
-      </section>
-
-      <!-- OFFER (HOW TO ORDER) -->
-      <section class="offer">
-        <img src="img/offer-flower.png" alt="flower" class="offer__flower" />
-        <div class="container">
-          <h2 class="title offer__title">Как сделать заказ</h2>
-          <div class="steps">
-            <div class="steps__left">
-              <p class="steps__number steps__number--first">1 шаг</p>
-              <p class="steps__text">
-                Выберите какие цветы или подарки вы хотите купить
-              </p>
-              <p class="steps__number">2 шаг</p>
-              <p class="steps__text">
-                Оформите заказ, и мы отправим вам подтверждение на электронную
-                почту, а так же менеджер свяжется с вами по телефону или в
-                WhatsApp
-              </p>
-              <p class="steps__number">3 шаг</p>
-              <p class="steps__text">
-                Наши флористы бережно подойдут к созданию букета цветов в самом
-                начале дня или накануне
-              </p>
-            </div>
-            <div class="steps__right">
-              <p class="steps__number">4 шаг</p>
-              <p class="steps__text">
-                Один из наших курьеров или партнёров доставит ваш заказ по
-                указанному адресу. Мы отправим вам сообщение в Whats App как
-                только заказ будет доставлен
-              </p>
-              <p class="steps__number">5 шаг</p>
-              <p class="steps__text">
-                Наслаждайтесь цветами , если вы заказали их для дома или
-                любовью, которой поделились, если вы заказали для друга
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <!-- REASON (SPECIAL OCCASION) -->
-    <section class="reason">
-      <div class="container">
-        <div class="reason__top">
-          <h2 class="title">
-            Особенный
-            <span class="title__accent title__accent--reason">повод?</span>
-          </h2>
-          <img src="img/reason1.png" alt="" class="reason__img" />
-        </div>
-        <div class="reason__info">
-          <div class="reason__text">
-            <p class="reason__main-text">
-              Мы готовы прийти на помощь и собрать уникальный букет, на любой
-              вкус, бюджет и для любого события по вашему индивидуальному
-              заказу.
-            </p>
-            <ul class="reason__list">
-              <li class="reason__item">
-                учтем даже самые изысканные пожелания;
-              </li>
-              <li class="reason__item">
-                подберем свежайшие цветы и сделаем уникальный букет или
-                композицию;
-              </li>
-              <li class="reason__item">
-                оплатить можно при получении или онлайн на сайте
-              </li>
-            </ul>
-            <div class="reason__action">
+            <div class="reason__images">
               <img
-                src="img/arrow-bottom.svg"
-                alt="arrow"
-                class="reason__arrow"
+                src="img/reason2.webp"
+                alt="Розовый букет"
+                class="reason__img"
+                width="230"
+                height="292"
+                loading="lazy"
               />
-              <a href="" class="btn reason__btn"
-                >собрать индивидуальный букет</a
-              >
+              <img
+                src="img/reason3.webp"
+                alt="Белый букет"
+                class="reason__img"
+                width="230"
+                height="292"
+                loading="lazy"
+              />
+              <img
+                src="img/reason4.webp"
+                alt="Красный букет"
+                class="reason__img"
+                width="230"
+                height="292"
+                loading="lazy"
+              />
             </div>
           </div>
-          <div class="reason__images">
-            <img src="img/reason2.png" alt="" class="reason__img" />
-            <img src="img/reason3.png" alt="" class="reason__img" />
-            <img src="img/reason4.png" alt="" class="reason__img" />
+        </div>
+      </section>
+
+      <!-- ===== ФОРМА С ВОПРОСОМ ===== -->
+      <section
+        class="questions"
+        id="questions"
+        aria-labelledby="questions-title"
+      >
+        <img
+          src="img/lists.webp"
+          alt=""
+          class="questions__lists"
+          width="700"
+          height="500"
+          loading="lazy"
+        />
+        <div class="container">
+          <h2 class="title questions__title" id="questions-title">
+            Остались
+            <span class="title__accent title__accent--questions">вопросы?</span>
+          </h2>
+          <div class="form reveal">
+            <p class="form__text">
+              Отправьте ваш вопрос, заказ, предложение или жалобу через форму
+              обратной связи, и наш специалист свяжется с вами в течение 15
+              минут.
+            </p>
+            <form
+              action="https://jsonplaceholder.typicode.com/posts"
+              method="post"
+              class="form__fields"
+              data-feedback
+            >
+              <label class="visually-hidden" for="name">Ваше имя</label>
+              <input
+                id="name"
+                required
+                name="name"
+                type="text"
+                placeholder="Ваше имя"
+                class="form__input"
+                autocomplete="name"
+              />
+              <p class="form__error" role="alert"></p>
+              <label class="visually-hidden" for="phone">Телефон</label>
+              <input
+                id="phone"
+                required
+                name="phone"
+                type="tel"
+                placeholder="+375 (29) 113-69-69"
+                class="form__input"
+                autocomplete="tel"
+              />
+              <p class="form__error" role="alert"></p>
+              <label class="visually-hidden" for="message">Комментарий</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Ваш комментарий"
+                class="form__textarea"
+                required
+              ></textarea>
+              <p class="form__error" role="alert"></p>
+              <p class="form__status" data-form-status aria-live="polite"></p>
+              <button class="btn form__btn" type="submit">отправить</button>
+              <p class="form__description">
+                Нажимая на кнопку «Отправить», я даю свое согласие на обработку
+                персональных данных, в соответствии с
+                <a href="#privacy" class="form__link"
+                  >Политикой конфиденциальности</a
+                >
+              </p>
+            </form>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- QUESTIONS (FEEDBACK FORM) -->
-    <section class="questions">
-      <img src="img/lists.png" alt="" class="questions__lists" />
-      <div class="container">
-        <h2 class="title questions__title">
-          Остались
-          <span class="title__accent title__accent--questions">вопросы?</span>
-        </h2>
-        <div class="form">
-          <p class="form__text">
-            Отправьте ваш вопрос, заказ, предложение или жалобу через форму
-            обратной связи, и наш специалист свяжется с вами в течение 15 минут.
-          </p>
-          <form
-            action="https://jsonplaceholder.typicode.com/posts"
-            autocomplete
-            method="post"
-            class="form__fields"
-          >
-            <input
-              required
-              name="FIO"
-              type="text"
-              placeholder="Ваше имя"
-              class="form__input"
-            />
-            <input
-              required
-              name="e-mail"
-              type="text"
-              placeholder="+7 (977) 777-77-77"
-              class="form__input"
-            />
-            <textarea
-              name="message"
-              id=""
-              cols="30"
-              rows="10"
-              placeholder="Ваш комментарий"
-              class="form__textarea"
-            ></textarea>
-          </form>
-          <button class="btn form__btn">отправить</button>
-          <p class="form__description">
-            Нажимая на кнопку «Отправить», я даю свое согласие на обработку
-            персональных данных, в соответствии с
-            <a href="" class="form__link"> Политикой конфиденциальности</a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- LINKS (SOCIAL GALLERY) -->
-    <section class="links">
-      <div class="container">
-        <div class="links__container">
-          <div class="links__images">
-            <img src="img/social1.png" alt="img" class="links__img" />
-            <img src="img/social2.png" alt="img" class="links__img" />
-            <img src="img/social3.png" alt="img" class="links__img" />
-            <img src="img/social4.png" alt="img" class="links__img" />
+      <!-- ===== СОЦСЕТИ ===== -->
+      <section class="links" id="instagram" aria-labelledby="links-title">
+        <h2 class="visually-hidden" id="links-title">Мы в социальных сетях</h2>
+        <div class="container">
+          <div class="links__container">
+            <div class="links__images">
+              <img
+                src="img/social1.webp"
+                alt="Букет в Instagram"
+                class="links__img"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+              <img
+                src="img/social2.webp"
+                alt="Композиция в Instagram"
+                class="links__img"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+              <img
+                src="img/social3.webp"
+                alt="Цветы в Instagram"
+                class="links__img"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+              <img
+                src="img/social4.webp"
+                alt="Студия Lover Flower"
+                class="links__img"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+            </div>
+            <div class="links__icons">
+              <a
+                href="https://instagram.com"
+                class="links__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img
+                  src="img/inst.svg"
+                  alt=""
+                  class="links__icon"
+                  width="40"
+                  height="40"
+                />
+              </a>
+              <a
+                href="https://wa.me/375291136969"
+                class="links__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <img
+                  src="img/whatsupp.svg"
+                  alt=""
+                  class="links__icon"
+                  width="40"
+                  height="40"
+                />
+              </a>
+              <a
+                href="tel:+375291136969"
+                class="links__link"
+                aria-label="Позвонить"
+              >
+                <img
+                  src="img/phone.svg"
+                  alt=""
+                  class="links__icon"
+                  width="40"
+                  height="40"
+                />
+              </a>
+            </div>
           </div>
-          <div class="links__icons">
-            <a href="" class="links__link">
-              <img src="img/inst.svg" alt="" class="links__icon" />
-            </a>
-            <a href="" class="links__link">
-              <img src="img/whatsupp.svg" alt="" class="links__icon" />
-            </a>
-            <a href="" class="links__link">
-              <img src="img/phone.svg" alt="" class="links__icon" />
-            </a>
-          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer" id="contacts">
       <div class="container">
         <div class="footer__container">
-          <!-- Requisites -->
           <div class="footer__info">
             <a href="index.html" class="footer__logo">
-              <img class="footer__logo-img" src="img/logo.svg" alt="logo" />
+              <img
+                class="footer__logo-img"
+                src="img/logo.svg"
+                alt="Lover Flower"
+                width="40"
+                height="56"
+              />
             </a>
             <p class="footer__title">реквизиты</p>
             <p class="footer__text">
@@ -406,185 +748,263 @@
             </p>
           </div>
 
-          <!-- Catalog links -->
           <div class="footer__catalog">
             <p class="footer__title">Каталог</p>
             <ul class="footer__list">
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Популярное</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Популярное</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Сухоцветы</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Сухоцветы</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Букеты роз</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Букеты роз</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Композиции из цветов</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Композиции из цветов</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Индивидуальный букет</p>
-                </a>
+                <a href="#reason" class="footer__link"
+                  ><span class="footer__text">Индивидуальный букет</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Букет на праздник</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Букет на праздник</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Упаковка подарков</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Упаковка подарков</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Шары</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Шары</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Открытки</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Открытки</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Конверты</p>
-                </a>
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__text">Конверты</span></a
+                >
               </li>
             </ul>
           </div>
 
-          <!-- Bouquet links -->
           <div class="footer__flowers">
             <p class="footer__title">Букет</p>
             <ul class="footer__list">
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для девушки</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для девушки</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для мужчины</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для мужчины</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для жены</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для жены</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для мамы</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для мамы</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для коллеги</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для коллеги</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для начальника</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для начальника</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для дочки</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для дочки</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для детей</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для детей</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для женщины</p>
-                </a>
+                <a href="#popular" class="footer__link"
+                  ><span class="footer__text">Для женщины</span></a
+                >
               </li>
             </ul>
           </div>
 
-          <!-- Main navigation -->
-          <div class="footer__nav">
+          <nav class="footer__nav" aria-label="Дополнительно">
             <ul class="footer__list">
-              <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">Доставка и оплата</p>
-                </a>
+              <li class="footer__nav-item footer__nav-item--mobile">
+                <a href="#catalog" class="footer__link"
+                  ><span class="footer__title">Каталог</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">О нас</p>
-                </a>
+                <a href="#offer" class="footer__link"
+                  ><span class="footer__title">Доставка и оплата</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">FAQ</p>
-                </a>
+                <a href="#reason" class="footer__link"
+                  ><span class="footer__title">О нас</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">Контакты</p>
-                </a>
+                <a href="#questions" class="footer__link"
+                  ><span class="footer__title">FAQ</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">для корпоративных клиентов</p>
-                </a>
+                <a href="#contacts" class="footer__link"
+                  ><span class="footer__title">Контакты</span></a
+                >
+              </li>
+              <li class="footer__nav-item">
+                <a href="#questions" class="footer__link"
+                  ><span class="footer__title"
+                    >для корпоративных клиентов</span
+                  ></a
+                >
               </li>
             </ul>
-          </div>
+          </nav>
 
-          <!-- Contacts -->
           <div class="footer__contacts">
             <ul class="footer__list">
               <li class="footer__item">
-                <p class="footer__title">zakaz@loverflower.by</p>
+                <p class="footer__title">
+                  <a href="mailto:zakaz@loverflower.by">zakaz@loverflower.by</a>
+                </p>
                 <p class="footer__text">
                   Доставка 24/7 по договоренности с оператором
                 </p>
               </li>
               <li class="footer__item">
                 <p class="footer__title">ул. Тимирязева 67</p>
-                <p class="footer__text">
-                  10:00 до 21:00 <br />
-                  без выходных
-                </p>
+                <p class="footer__text">10:00 до 21:00 <br />без выходных</p>
               </li>
               <li class="footer__item">
-                <p class="footer__title">+375 (29) 113-69-69</p>
+                <p class="footer__title">
+                  <a href="tel:+375291136969">+375 (29) 113-69-69</a>
+                </p>
                 <p class="footer__text">прием звонков круглосуточно</p>
               </li>
             </ul>
             <div class="footer__social">
-              <a href="" class="footer__social-link">
-                <img src="img/inst.svg" alt="" class="footer__social-icon" />
+              <a
+                href="https://instagram.com"
+                class="footer__social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img
+                  src="img/inst.svg"
+                  alt=""
+                  class="footer__social-icon"
+                  width="24"
+                  height="24"
+                />
               </a>
-              <a href="" class="footer__social-link">
+              <a
+                href="https://wa.me/375291136969"
+                class="footer__social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
                 <img
                   src="img/whatsupp.svg"
                   alt=""
                   class="footer__social-icon"
+                  width="24"
+                  height="24"
                 />
               </a>
-              <a href="" class="footer__social-link">
-                <img src="img/phone.svg" alt="" class="footer__social-icon" />
+              <a
+                href="tel:+375291136969"
+                class="footer__social-link"
+                aria-label="Позвонить"
+              >
+                <img
+                  src="img/phone.svg"
+                  alt=""
+                  class="footer__social-icon"
+                  width="24"
+                  height="24"
+                />
               </a>
             </div>
           </div>
         </div>
+        <p class="visually-hidden" id="privacy">
+          Политика конфиденциальности: персональные данные используются только
+          для ответа на обращение.
+        </p>
       </div>
     </footer>
+
+    <!-- ===== ОКНО ПОИСКА ===== -->
+    <div
+      class="search"
+      data-search
+      inert
+      role="dialog"
+      aria-modal="true"
+      aria-label="Поиск"
+    >
+      <button
+        class="search__close"
+        type="button"
+        data-search-close
+        aria-label="Закрыть поиск"
+      >
+        ×
+      </button>
+      <div class="search__dialog">
+        <form class="search__form" action="#catalog" method="get">
+          <label class="visually-hidden" for="site-search"
+            >Поиск по сайту</label
+          >
+          <input
+            id="site-search"
+            class="search__input"
+            type="search"
+            name="q"
+            placeholder="Букет, розы, сухоцветы…"
+            data-search-input
+          />
+          <button class="search__submit" type="submit">Найти</button>
+        </form>
+        <p class="search__hint">
+          Попробуйте: сухоцветы, розы, индивидуальный букет
+        </p>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
   </body>
 </html>
