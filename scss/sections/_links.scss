@@ -1,0 +1,163 @@
+@use "../abstracts/variables" as *;
+
+/* --- Соцсети --- */
+.links {
+  max-width: $page-width;
+  margin: 0 auto;
+  padding: 64px 0 80px;
+  background-image: url("../img/links-bg.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+@media (min-width: 1280px) {
+  .links {
+    padding: 261px 0 200px;
+    background-position: center top;
+  }
+}
+
+.links__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+@media (min-width: 1024px) {
+  .links__container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+}
+
+.links__images {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .links__images {
+    display: flex;
+    gap: 20px;
+    width: auto;
+  }
+}
+
+@media (min-width: 1280px) {
+  .links__images {
+    gap: 30px;
+  }
+}
+
+.links__images::after {
+  content: "";
+  display: none;
+  position: absolute;
+  right: -380px;
+  top: 0;
+  width: 350px;
+  height: 1px;
+  background-color: $color-accent;
+}
+
+@media (min-width: 1440px) {
+  .links__images::after {
+    display: block;
+  }
+}
+
+.links__img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  transition:
+    transform $duration-slow $ease,
+    filter $duration $ease;
+}
+
+@media (min-width: 768px) {
+  .links__img {
+    width: 160px;
+    height: 160px;
+    flex: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .links__img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.08);
+  }
+}
+
+.links__icons {
+  display: flex;
+  gap: 12px;
+}
+
+@media (min-width: 1280px) {
+  .links__icons {
+    gap: 26px;
+  }
+}
+
+.links__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  text-decoration: none;
+  transition: transform $duration $ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .links__link:hover {
+    transform: translateY(-2px) scale(1.1);
+  }
+}
+
+.links__icon {
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 767px) {
+  .links {
+    padding: 55px 0 100px;
+  }
+
+  .links__container {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 49px;
+  }
+
+  .links__icons {
+    justify-content: flex-end;
+    gap: 0;
+  }
+
+  .links__icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .links__link + .links__link {
+    margin-left: -4px;
+  }
+
+  .links__images {
+    gap: 6px;
+  }
+
+  .links__img {
+    height: 137px;
+  }
+}

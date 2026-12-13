@@ -1,0 +1,54 @@
+@use "../abstracts/variables" as *;
+
+/* --- Как сделать заказ --- */
+.offer {
+  position: relative;
+  padding-bottom: 80px;
+  overflow: hidden;
+}
+
+@media (min-width: 1280px) {
+  .offer {
+    padding-bottom: 170px;
+  }
+}
+
+.offer__title {
+  max-width: 690px;
+  margin-left: 0;
+}
+
+.offer__flower {
+  display: block;
+  position: absolute;
+  top: -5px;
+  left: 0;
+  z-index: 0;
+  width: 182px;
+  pointer-events: none;
+}
+
+.offer .container {
+  z-index: 1;
+}
+
+@media (min-width: 768px) {
+  .offer__flower {
+    top: 40px;
+    z-index: $z-flower;
+    width: 140px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .offer__flower {
+    width: 220px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .offer__flower {
+    top: 11px;
+    width: auto;
+  }
+}

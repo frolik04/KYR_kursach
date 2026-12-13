@@ -1,0 +1,85 @@
+@use "../abstracts/variables" as *;
+
+/* --- Страница 404 --- */
+.not-found {
+  min-height: calc(100vh - 62px - 420px);
+  height: auto;
+  background: $color-bg url("../img/404-bg.webp") no-repeat center top;
+  background-size: cover;
+
+  @media (min-width: 1024px) {
+    height: 700px;
+    min-height: 700px;
+    background-size: auto 820px;
+    background-position: center -40px;
+  }
+
+  @media (min-width: 1280px) {
+    height: 944px;
+    min-height: 944px;
+    background-size: auto;
+    background-position: center -80px;
+  }
+
+  &__container {
+    position: relative;
+    height: 100%;
+    min-height: 520px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 40px 0 48px;
+
+    @media (min-width: 1280px) {
+      display: block;
+      min-height: 100%;
+      padding: 0;
+    }
+  }
+
+  &__info {
+    text-transform: uppercase;
+    text-align: center;
+
+    @media (min-width: 1280px) {
+      position: absolute;
+      top: 749px;
+      left: 749px;
+      text-align: left;
+    }
+  }
+
+  &__code,
+  &__text {
+    margin: 0 0 20px;
+    color: $color-white;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.04em;
+    font-weight: 400;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: $color-accent;
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0 calc(50% + 10px);
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    transition: color $duration $ease, transform $duration $ease;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        color: $color-white;
+        transform: translateX(4px);
+      }
+    }
+  }
+}

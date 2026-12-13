@@ -1,0 +1,147 @@
+@use "../abstracts/variables" as *;
+
+/* --- Каталог --- */
+.catalog {
+  padding-top: 56px;
+}
+
+@media (min-width: 768px) {
+  .catalog {
+    padding-top: 80px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .catalog {
+    padding-top: 110px;
+  }
+}
+
+.catalog__container {
+  max-width: $page-width;
+  margin: 0 auto;
+  padding-bottom: 64px;
+  background-image: url("../img/catalog-bg.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+@media (min-width: 1280px) {
+  .catalog__container {
+    padding-bottom: 185px;
+  }
+}
+
+.catalog__top,
+.catalog__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 1024px) {
+  .catalog__top {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+.catalog__bottom {
+  margin-top: 20px;
+}
+
+@media (min-width: 1024px) {
+  .catalog__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 30px;
+  }
+}
+
+.catalog__info {
+  max-width: 540px;
+  margin-top: 10px;
+}
+
+@media (min-width: 1024px) {
+  .catalog__info {
+    margin-left: 24px;
+  }
+}
+
+.catalog__info-text {
+  color: $color-white;
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0.04em;
+  font-weight: 300;
+}
+
+.catalog__info-text--sub {
+  margin-top: 20px;
+}
+
+@media (min-width: 1280px) {
+  .catalog__info-text {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .catalog__info-text--sub {
+    margin-top: 30px;
+  }
+
+  .catalog__top {
+    gap: 0;
+    padding-top: 19px;
+  }
+
+  .catalog__info {
+    flex: none;
+    width: 540px;
+    margin-top: 0;
+    margin-left: 95px;
+  }
+
+  .catalog__bottom {
+    align-items: flex-start;
+    margin-top: 0;
+  }
+
+  .catalog-card--left {
+    margin-top: -62px;
+  }
+
+  .catalog__bottom .catalog-card:last-child {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .catalog {
+    padding-top: 1px;
+  }
+
+  .catalog__container {
+    padding-bottom: 76px;
+  }
+
+  .catalog__info {
+    display: none;
+  }
+
+  .catalog__top,
+  .catalog__bottom {
+    display: contents;
+  }
+
+  .catalog__container .container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 20px;
+  }
+}

@@ -1,0 +1,46 @@
+@use "../abstracts/variables" as *;
+
+/* --- Вопросы --- */
+.questions {
+  position: relative;
+  max-width: $page-width;
+  margin: 0 auto;
+  padding-top: 72px;
+  padding-bottom: 80px;
+  overflow: hidden;
+  background: url("../img/questions-bg.webp") center / cover no-repeat;
+}
+
+@media (min-width: 1280px) {
+  .questions {
+    padding-top: 32px;
+    padding-bottom: 52px;
+  }
+}
+
+.questions__lists {
+  display: none;
+  position: absolute;
+  top: 20px;
+  left: 0;
+  max-width: 52%;
+  pointer-events: none;
+}
+
+@media (min-width: 1024px) {
+  .questions__lists {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .questions {
+    padding-top: 30px;
+    padding-bottom: 34px;
+  }
+
+  .questions .title__accent {
+    display: block;
+    margin: 0;
+  }
+}

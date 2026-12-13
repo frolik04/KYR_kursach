@@ -1,0 +1,161 @@
+@use "../abstracts/variables" as *;
+
+/* --- Главный блок --- */
+.hero {
+  position: relative;
+  min-height: 640px;
+  padding: 24px 0 80px;
+  overflow: hidden;
+  background: url("../img/bg-bot.webp") center top / cover no-repeat;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: 820px;
+    padding: 40px 0 120px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    margin-top: -80px;
+    padding-top: 100px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero {
+    height: 1244px;
+    min-height: 1244px;
+    margin-top: -80px;
+    padding: 80px 0 0;
+    background-size: contain;
+    background-position: center;
+  }
+}
+
+.hero__title {
+  position: relative;
+  z-index: $z-content;
+  margin: 32px 0 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: $font-display;
+  font-size: 56px;
+  line-height: 52px;
+  letter-spacing: 0.12em;
+  font-weight: 300;
+}
+
+@media (min-width: 480px) {
+  .hero__title {
+    font-size: 72px;
+    line-height: 64px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero__title {
+    margin-top: 40px;
+    font-size: 110px;
+    line-height: 92px;
+    letter-spacing: 0.16em;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero__title {
+    font-size: 140px;
+    line-height: 116px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero__title {
+    margin-top: 50px;
+    font-size: 200px;
+    line-height: 153px;
+    letter-spacing: 0.2em;
+  }
+}
+
+.hero__title-accent {
+  position: relative;
+  z-index: $z-accent;
+  display: block;
+}
+
+.hero__flower {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  z-index: $z-flower;
+  width: 160%;
+  max-width: none;
+  pointer-events: none;
+  transform: translateX(-50%);
+  animation: float-y 8s $ease infinite;
+}
+
+@media (min-width: 576px) {
+  .hero__flower {
+    width: 920px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero__flower {
+    top: 0;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__flower {
+    animation: none;
+  }
+}
+
+.hero .btn {
+  display: flex;
+}
+
+@media (max-width: 1023px) {
+  .hero .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero .subtitle {
+    margin-top: 52px;
+  }
+}
+
+@media (max-width: 479px) {
+  .hero {
+    min-height: 740px;
+    padding-top: 0;
+    margin-top: -62px;
+  }
+
+  .hero__title {
+    margin-top: 13px;
+    font-size: 50px;
+    line-height: 51px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero .subtitle {
+    max-width: 212px;
+    margin-top: 414px;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .hero .btn {
+    margin-top: 20px;
+  }
+}
