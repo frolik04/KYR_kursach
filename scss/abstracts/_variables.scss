@@ -1,0 +1,28 @@
+/* --- Переменные --- */
+$color-bg: #040a0a;
+$color-black: #000;
+$color-white: #fff;
+$color-accent: #43ffd2;
+$color-pink: #d978ac;
+$color-input-text: #8a9a96;
+$color-panel: rgba(0, 0, 0, 0.2);
+$color-header: rgba(4, 10, 10, 0.92);
+$color-overlay: rgba(4, 10, 10, 0.96);
+$color-muted: rgba(255, 255, 255, 0.7);
+
+$font-base: "Oswald", sans-serif;
+$font-display: "Cormorant", serif;
+
+$container-width: 1110px;
+$page-width: 1440px;
+
+$ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+$duration: 0.28s;
+$duration-slow: 0.45s;
+
+$z-flower: 1;
+$z-accent: 2;
+$z-content: 3;
+$z-header: 20;
+$z-overlay: 30;
+$z-modal: 40;
