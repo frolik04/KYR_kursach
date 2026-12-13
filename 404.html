@@ -2,65 +2,116 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Страница не найдена — Lover Flower" />
+    <meta name="theme-color" content="#040a0a" />
     <title>Страница не найдена — Lover Flower</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400&family=Oswald:wght@200;300;400;700&display=swap"
-    />
-    <link rel="stylesheet" href="/dist/main.css" />
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="dist/main.css" />
   </head>
-
   <body>
-    <!-- HEADER -->
-    <header class="header header--solid">
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <!-- ===== ШАПКА САЙТА ===== -->
+    <header class="header header--solid" data-header>
       <div class="container header__container">
+        <button
+          class="burger"
+          type="button"
+          data-burger
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
         <a href="index.html" class="header__logo">
-          <img class="header__logo-img" src="img/logo.svg" alt="Lover Flower" />
+          <img
+            class="header__logo-img"
+            src="img/logo.svg"
+            alt="Lover Flower"
+            width="103"
+            height="56"
+          />
         </a>
-        <nav class="header__nav">
+        <nav
+          class="header__nav"
+          id="site-nav"
+          aria-label="Основное меню"
+          data-nav
+        >
           <ul class="menu">
             <li class="menu__item">
-              <a href="" class="menu__link">Каталог</a>
+              <a href="index.html#catalog" class="menu__link">Каталог</a>
             </li>
             <li class="menu__item">
-              <a href="" class="menu__link">Доставка и оплата</a>
+              <a href="index.html#offer" class="menu__link"
+                >Доставка и оплата</a
+              >
             </li>
             <li class="menu__item">
-              <a href="" class="menu__link">О нас</a>
+              <a href="index.html#reason" class="menu__link">О нас</a>
             </li>
             <li class="menu__item">
-              <a href="" class="menu__link">Контакты</a>
+              <a href="index.html#contacts" class="menu__link">Контакты</a>
             </li>
             <li class="menu__item">
-              <a href="" class="menu__link">FAQ</a>
+              <a href="index.html#questions" class="menu__link">FAQ</a>
             </li>
             <li class="menu__item">
-              <a href="" class="menu__link">
-                <span class="menu__search-icon"></span>
+              <a href="#search" class="menu__link" data-search-open>
+                <span class="menu__search-icon" aria-hidden="true"></span>
                 Поиск
               </a>
             </li>
           </ul>
         </nav>
+        <a href="tel:+375291136969" class="header__phone header__phone--mobile">
+          <img
+            src="img/call.svg"
+            alt=""
+            class="header__phone-icon"
+            width="16"
+            height="16"
+          />
+          +375 (29) 113-69-69
+        </a>
         <div class="header__contacts">
           <a href="tel:+375291136969" class="header__phone">
-            <img src="img/call.svg" alt="" class="header__phone-icon" />
+            <img
+              src="img/call.svg"
+              alt=""
+              class="header__phone-icon"
+              width="16"
+              height="16"
+            />
             +375 (29) 113-69-69
           </a>
-          <a href="" class="header__cart" aria-label="Корзина">
-            <img src="img/cart.svg" alt="" class="header__cart-icon" />
+          <a
+            href="index.html#popular"
+            class="header__cart"
+            aria-label="Корзина, 5 товаров"
+          >
+            <img
+              src="img/cart.svg"
+              alt=""
+              class="header__cart-icon"
+              width="25"
+              height="23"
+            />
             <span class="header__cart-count">5</span>
           </a>
         </div>
       </div>
     </header>
 
-    <!-- 404 -->
-    <main class="not-found">
+    <!-- ===== ОСНОВНАЯ ЧАСТЬ ===== -->
+    <main class="not-found" id="main">
       <div class="container not-found__container">
         <div class="not-found__info">
           <h1 class="not-found__code">Ошибка 404</h1>
@@ -70,14 +121,19 @@
       </div>
     </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer" id="contacts">
       <div class="container">
         <div class="footer__container">
-          <!-- Requisites -->
           <div class="footer__info">
             <a href="index.html" class="footer__logo">
-              <img class="footer__logo-img" src="img/logo.svg" alt="logo" />
+              <img
+                class="footer__logo-img"
+                src="img/logo.svg"
+                alt="Lover Flower"
+                width="40"
+                height="56"
+              />
             </a>
             <p class="footer__title">реквизиты</p>
             <p class="footer__text">
@@ -87,186 +143,255 @@
               Минск, улица Толстого
             </p>
           </div>
-
-          <!-- Catalog links -->
           <div class="footer__catalog">
             <p class="footer__title">Каталог</p>
             <ul class="footer__list">
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Популярное</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Популярное</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Сухоцветы</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Сухоцветы</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Букеты роз</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Букеты роз</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Композиции из цветов</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Композиции из цветов</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Индивидуальный букет</p>
-                </a>
+                <a href="index.html#reason" class="footer__link"
+                  ><span class="footer__text">Индивидуальный букет</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Букет на праздник</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Букет на праздник</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Упаковка подарков</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Упаковка подарков</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Шары</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Шары</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Открытки</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Открытки</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Конверты</p>
-                </a>
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__text">Конверты</span></a
+                >
               </li>
             </ul>
           </div>
-
-          <!-- Bouquet links -->
           <div class="footer__flowers">
             <p class="footer__title">Букет</p>
             <ul class="footer__list">
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для девушки</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для девушки</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для мужчины</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для мужчины</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для жены</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для жены</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для мамы</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для мамы</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для коллеги</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для коллеги</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для начальника</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для начальника</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для дочки</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для дочки</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для детей</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для детей</span></a
+                >
               </li>
               <li class="footer__item">
-                <a href="" class="footer__link">
-                  <p class="footer__text">Для женщины</p>
-                </a>
+                <a href="index.html#popular" class="footer__link"
+                  ><span class="footer__text">Для женщины</span></a
+                >
               </li>
             </ul>
           </div>
-
-          <!-- Main navigation -->
-          <div class="footer__nav">
+          <nav class="footer__nav" aria-label="Дополнительно">
             <ul class="footer__list">
-              <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">Доставка и оплата</p>
-                </a>
+              <li class="footer__nav-item footer__nav-item--mobile">
+                <a href="index.html#catalog" class="footer__link"
+                  ><span class="footer__title">Каталог</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">О нас</p>
-                </a>
+                <a href="index.html#offer" class="footer__link"
+                  ><span class="footer__title">Доставка и оплата</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">FAQ</p>
-                </a>
+                <a href="index.html#reason" class="footer__link"
+                  ><span class="footer__title">О нас</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">Контакты</p>
-                </a>
+                <a href="index.html#questions" class="footer__link"
+                  ><span class="footer__title">FAQ</span></a
+                >
               </li>
               <li class="footer__nav-item">
-                <a href="" class="footer__link">
-                  <p class="footer__title">для корпоративных клиентов</p>
-                </a>
+                <a href="index.html#contacts" class="footer__link"
+                  ><span class="footer__title">Контакты</span></a
+                >
+              </li>
+              <li class="footer__nav-item">
+                <a href="index.html#questions" class="footer__link"
+                  ><span class="footer__title"
+                    >для корпоративных клиентов</span
+                  ></a
+                >
               </li>
             </ul>
-          </div>
-
-          <!-- Contacts -->
+          </nav>
           <div class="footer__contacts">
             <ul class="footer__list">
               <li class="footer__item">
-                <p class="footer__title">zakaz@loverflower.by</p>
+                <p class="footer__title">
+                  <a href="mailto:zakaz@loverflower.by">zakaz@loverflower.by</a>
+                </p>
                 <p class="footer__text">
                   Доставка 24/7 по договоренности с оператором
                 </p>
               </li>
               <li class="footer__item">
                 <p class="footer__title">ул. Тимирязева 67</p>
-                <p class="footer__text">
-                  10:00 до 21:00 <br />
-                  без выходных
-                </p>
+                <p class="footer__text">10:00 до 21:00 <br />без выходных</p>
               </li>
               <li class="footer__item">
-                <p class="footer__title">+375 (29) 113-69-69</p>
+                <p class="footer__title">
+                  <a href="tel:+375291136969">+375 (29) 113-69-69</a>
+                </p>
                 <p class="footer__text">прием звонков круглосуточно</p>
               </li>
             </ul>
             <div class="footer__social">
-              <a href="" class="footer__social-link">
-                <img src="img/inst.svg" alt="" class="footer__social-icon" />
+              <a
+                href="https://instagram.com"
+                class="footer__social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img
+                  src="img/inst.svg"
+                  alt=""
+                  class="footer__social-icon"
+                  width="24"
+                  height="24"
+                />
               </a>
-              <a href="" class="footer__social-link">
+              <a
+                href="https://wa.me/375291136969"
+                class="footer__social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
                 <img
                   src="img/whatsupp.svg"
                   alt=""
                   class="footer__social-icon"
+                  width="24"
+                  height="24"
                 />
               </a>
-              <a href="" class="footer__social-link">
-                <img src="img/phone.svg" alt="" class="footer__social-icon" />
+              <a
+                href="tel:+375291136969"
+                class="footer__social-link"
+                aria-label="Позвонить"
+              >
+                <img
+                  src="img/phone.svg"
+                  alt=""
+                  class="footer__social-icon"
+                  width="24"
+                  height="24"
+                />
               </a>
             </div>
           </div>
         </div>
       </div>
     </footer>
+
+    <div
+      class="search"
+      data-search
+      inert
+      role="dialog"
+      aria-modal="true"
+      aria-label="Поиск"
+    >
+      <button
+        class="search__close"
+        type="button"
+        data-search-close
+        aria-label="Закрыть поиск"
+      >
+        ×
+      </button>
+      <div class="search__dialog">
+        <form class="search__form" action="index.html#catalog" method="get">
+          <label class="visually-hidden" for="site-search"
+            >Поиск по сайту</label
+          >
+          <input
+            id="site-search"
+            class="search__input"
+            type="search"
+            name="q"
+            placeholder="Букет, розы, сухоцветы…"
+            data-search-input
+          />
+          <button class="search__submit" type="submit">Найти</button>
+        </form>
+        <p class="search__hint">
+          Попробуйте: сухоцветы, розы, индивидуальный букет
+        </p>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
   </body>
 </html>
